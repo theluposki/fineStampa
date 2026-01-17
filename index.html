@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gravateria FineStampa - Alto Padrão</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+<body>
+
+<nav>
+  <div class="container nav-content">
+    <div class="logo">
+      <img src="./assets/fineStampa/logo.png" alt="Gravateria FineStampa">
+    </div>
+
+    <button class="menu-btn" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <div class="nav-links">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div>
+    <h2>Elegância que se vê.<br><span>Qualidade que se sente.</span></h2>
+    <p>
+      Gravatas de alto padrão com grande estoque e pronta entrega.
+    </p>
+    <a href="#catalogo">Ver Coleção</a>
+  </div>
+</section>
+
+<section class="container cards">
+  <div class="card">
+    <i class="fa-solid fa-boxes-stacked"></i>
+    <h3>Grande Estoque</h3>
+    <p>Centenas de modelos disponíveis.</p>
+  </div>
+
+  <div class="card">
+    <i class="fa-solid fa-truck-fast"></i>
+    <h3>Pronta Entrega</h3>
+    <p>Envio imediato para todo o Brasil.</p>
+  </div>
+
+  <div class="card">
+    <i class="fa-solid fa-gem"></i>
+    <h3>Alto Padrão</h3>
+    <p>Acabamento premium e design refinado.</p>
+  </div>
+</section>
+
+<section id="catalogo" class="catalog">
+  <div class="container">
+    <h2>Nossa coleção</h2>
+
+    <div class="products">
+
+      <div class="product">
+        <img src="assets/fineStampa/image1.png">
+        <div>
+          <h4>Gravatas Lisas</h4>
+          <p>Cores clássicas e modernas</p>
+          <a href="#" onclick="solicitarOrcamento('Gravatas Lisas'); return false;">
+            <i class="fa-brands fa-whatsapp"></i> Solicitar
+          </a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="assets/fineStampa/image2.png">
+        <div>
+          <h4>Gravatas Estampadas</h4>
+          <p>Estilo e personalidade</p>
+          <a href="#" onclick="solicitarOrcamento('Gravatas Estampadas'); return false;">
+            <i class="fa-brands fa-whatsapp"></i> Solicitar
+          </a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="assets/fineStampa/image3.png">
+        <div>
+          <h4>Linha Premium</h4>
+          <p>Para ocasiões especiais</p>
+          <a href="#" onclick="solicitarOrcamento('Linha Premium'); return false;">
+            <i class="fa-brands fa-whatsapp"></i> Solicitar
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer id="contato">
+  <div class="container footer-content">
+
+    <div class="footer-brand">
+      <h3>Gravateria FineStampa</h3>
+      <p>Elegância em cada detalhe.</p>
+      <p class="footer-slogan">Atacado e Varejo</p>
+    </div>
+
+    <div class="footer-info">
+      <h4>Contato</h4>
+
+      <p><i class="fa-brands fa-whatsapp"></i> Atendimento via WhatsApp</p>
+      <p><i class="fa-solid fa-truck"></i> Envio imediato</p>
+    </div>
+
+    <div class="footer-cta">
+      <h4>Compre agora</h4>
+      <a href="#" class="footer-btn" onclick="solicitarOrcamento('Contato pelo site'); return false;">
+        <i class="fa-brands fa-whatsapp"></i>
+        Falar no WhatsApp
+      </a>
+    </div>
+
+  </div>
+
+  <div class="footer-copy">
+    <p>© 2026 Gravateria FineStampa — Todos os direitos reservados</p>
+  </div>
+</footer>
+
+<script src="./app.js"></script>
+</body>
+</html>

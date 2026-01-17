@@ -1,0 +1,357 @@
+/* =========================
+   RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-main: #050505;
+  --bg-soft: #0c0c0c;
+
+  --gold: #c9a23f;
+  --gold-light: #f5d77a;
+
+  --text-main: #f5f5f5;
+  --text-muted: #9a9a9a;
+}
+
+body {
+  background: var(--bg-main);
+  color: var(--text-main);
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+  max-width: 1320px;
+  margin: auto;
+  padding: 0 24px;
+}
+
+/* =========================
+   NAVBAR (MINIMAL PREMIUM)
+========================= */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  background: rgba(5,5,5,.65);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(201,162,63,.15);
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 12px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo img {
+  width: 130px;
+  height: 50px;
+  object-fit: cover;
+}
+
+.logo h1 {
+  font-size: 16px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.nav-links a {
+  margin-left: 36px;
+  text-decoration: none;
+  color: var(--text-main);
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 0;
+  height: 1px;
+  background: var(--gold);
+  transition: width .3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 33px;
+  color: var(--gold);
+}
+
+/* =========================
+   HERO (ESTILO MARCA DE LUXO)
+========================= */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 120px 12px 0 12px;
+  background:
+    linear-gradient(
+      rgba(0,0,0,.75),
+      rgba(0,0,0,.85)
+    ),
+    url("./assets/fineStampa/hero.png") center / cover no-repeat;
+}
+
+.hero h2 {
+  font-size: 58px;
+  font-weight: 300;
+  line-height: 1.1;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+}
+
+.hero span {
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.hero p {
+  max-width: 640px;
+  margin: auto;
+  color: var(--text-muted);
+  font-size: 18px;
+  margin-bottom: 48px;
+}
+
+.hero a {
+  padding: 18px 46px;
+  border-radius: 50px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  text-decoration: none;
+  letter-spacing: 2px;
+  font-size: 13px;
+  text-transform: uppercase;
+  transition: background .3s ease, color .3s ease;
+}
+
+.hero a:hover {
+  background: var(--gold);
+  color: #000;
+}
+
+/* =========================
+   FEATURE SECTION (SEM CARDS PESADOS)
+========================= */
+.cards {
+  padding: 140px 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+  gap: 80px;
+  text-align: center;
+}
+
+.card {
+  background: none;
+}
+
+.card i {
+  font-size: 38px;
+  color: var(--gold);
+  margin-bottom: 24px;
+}
+
+.card h3 {
+  letter-spacing: 2px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--text-muted);
+}
+
+/* =========================
+   CATALOG (EDITORIAL STYLE)
+========================= */
+.catalog {
+  padding: 140px 0;
+  background: var(--bg-soft);
+}
+
+.catalog h2 {
+  text-align: center;
+  margin-bottom: 80px;
+  font-size: 40px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  color: var(--gold);
+}
+
+/* =========================
+   PRODUCTS
+========================= */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+  gap: 60px;
+}
+
+.product {
+  background: none;
+}
+
+.product img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border-radius: 4px;
+}
+
+.product h4 {
+  font-weight: 500;
+  letter-spacing: 2px;
+  margin-bottom: 6px;
+}
+
+.product p {
+  color: var(--text-muted);
+  margin-bottom: 22px;
+}
+
+.product a {
+  text-decoration: none;
+  color: var(--gold);
+  letter-spacing: 2px;
+  font-size: 12px;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 6px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  padding: 140px 0 40px;
+  background: #000;
+  border-top: 1px solid rgba(201,162,63,.15);
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+  gap: 80px;
+}
+
+.footer-brand h3 {
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.footer-slogan {
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.footer-info i {
+  color: var(--gold);
+  margin-right: 4px;
+}
+
+.footer-info > h4 {
+  margin-bottom: 8px;
+}
+.footer-info > p {
+  margin-bottom: 6px;
+}
+
+.footer-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #000;
+  background: var(--gold);
+  padding: 18px 36px;
+  border-radius: 50px;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.footer-cta > h4 {
+  margin-bottom: 20px;
+}
+
+.footer-copy {
+  margin-top: 80px;
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+}
+
+
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 768px) {
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 88px;
+    left: 0;
+    width: 100%;
+    background: #000;
+    display: none;
+    flex-direction: column;
+    padding: 24px 0;
+    text-align: center;
+  }
+
+  .nav-links a {
+    margin: 16px 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hero h2 {
+    font-size: 40px;
+  }
+
+  .product img {
+    height: 320px;
+  }
+}
